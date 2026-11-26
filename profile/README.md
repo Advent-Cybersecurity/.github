@@ -1,40 +1,30 @@
-<div align="center">
-
 # Advent Cybersecurity
 
-**Offensive and defensive security under one roof.**
+**Security research, vulnerability assessments, and penetration testing.**
 
-[Website](https://www.adventcybersecurity.com) · [Services](https://www.adventcybersecurity.com) · [Field Manual](https://fm.adventcybersecurity.com/) · [Contact](https://www.adventcybersecurity.com/contact)
+Advent Cybersecurity investigates how systems fail, publishes its research, and helps teams evaluate security risks within an agreed scope. Our work is documented so findings can be understood, tested, and addressed.
 
-</div>
-
----
-
-We help small-to-mid-size businesses strengthen their posture with hands-on red team and blue team work, not checkbox compliance.
+[Website](https://www.adventcybersecurity.com/) · [Services](https://www.adventcybersecurity.com/services) · [Research](https://www.adventcybersecurity.com/research) · [Open source](https://www.adventcybersecurity.com/open-source) · [Contact](https://www.adventcybersecurity.com/contact)
 
 ## Services
 
-- Penetration testing (web applications, networks)
-- Vulnerability assessments
-- Red team engagements
-- Security architecture review
-- Security awareness training
+- **[Security research](https://www.adventcybersecurity.com/services/security-research):** Investigate a defined security question and document the methods, evidence, and limits behind the findings.
+- **[Vulnerability assessments](https://www.adventcybersecurity.com/services/vulnerability-assessments):** Identify and prioritize weaknesses across an agreed set of systems, with findings teams can investigate and address.
+- **[Penetration testing](https://www.adventcybersecurity.com/services/penetration-testing):** Test whether weaknesses form meaningful attack paths within a defined scope, with evidence and remediation guidance.
 
-[Book a discovery call](https://www.adventcybersecurity.com/contact)
+## Published research
 
-## Products
+Our [research papers](https://www.adventcybersecurity.com/research/papers) provide links to their original publications, dates, and citation records. They show the questions we study and the evidence behind our conclusions.
 
-| Product | Description | Status |
-|---|---|---|
-| [Breachwright](https://www.adventcybersecurity.com/software/breachwright) | AI-powered pentest management software | Open source |
-| [Advent Field Manual](https://fm.adventcybersecurity.com/) | Open offensive security reference | Live |
+## Open source
 
-## Reporting a vulnerability
+| Project | Purpose |
+| --- | --- |
+| **[Advent Prompt Pwn](https://github.com/Advent-Cybersecurity/Advent-Prompt-Pwn)** | A Python toolkit for authorized adversarial testing of language models and AI applications, with explicit scope and reproducible evidence. [Documentation](https://www.adventcybersecurity.com/community/advent-prompt-pwn). |
+| **[Breachwright](https://github.com/Advent-Cybersecurity/breachwright)** | A workspace for managing penetration-test findings, evidence, retests, and reports, with optional AI assistance. [Project page](https://www.adventcybersecurity.com/software/breachwright). |
 
-If you have found a security issue in an Advent Cybersecurity project, use GitHub's private vulnerability reporting on the relevant repository, or see the project's `SECURITY.md` for project-specific contact details.
+## Get in touch
 
-## Contact
+Have a research question or a system to assess? [Contact Advent](https://www.adventcybersecurity.com/contact) or email **contact@adventcybersecurity.com**.
 
-- Web: [adventcybersecurity.com](https://www.adventcybersecurity.com)
-- Engagement: [discovery call](https://www.adventcybersecurity.com/contact)
-- Location: Virginia, United States
+Please report suspected vulnerabilities privately through the affected repository's security reporting channel or the [contact page](https://www.adventcybersecurity.com/contact).
